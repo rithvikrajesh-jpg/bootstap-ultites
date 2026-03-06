@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" />
+
+</head>
+<body>
+ <div id="projects" class="container mt-5 pt-5">
+ 
+    <h1 class="text-warning mb-3 pb-2"> my projects</h1>
+    <div class="row">
+        <div class="col-4 mb-5">
+        
+    </div>
+    <div class="card" style " width: 18rem;">
+    <img src="/Users/rithvikrajesh/Desktop/pdy.jpg" class="card-img-top" alt="" style= "height: 13rem">
+        
+    </div>
+    <div class="col-4 mb-5">
+        
+    </div>
+div class="card-body">
+        <h5 class="card-title">messaging web app</h5>
+    <p class="card-text">hi i am Rithvik i am presenting u a card title</p>
+   <a href="" class="btn btn-warning">have a look</a>     
+    
+</body>
+</html>
